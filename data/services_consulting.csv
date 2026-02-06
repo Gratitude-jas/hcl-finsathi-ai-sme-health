@@ -1,0 +1,4 @@
+date,industry,revenue_stream_1,cogs,operating_costs,accounts_receivable,accounts_payable,inventory_value,short_term_loan,long_term_debt,gst_paid,itc_claimed
+2025-01,services,300000,40000,130000,160000,20000,20000,10000,20000,15000,14500
+2025-02,services,320000,42000,135000,165000,21000,19000,9000,19000,16000,15500
+2025-03,services,340000,45000,138000,170000,22000,18500,8000,18000,17000,16500

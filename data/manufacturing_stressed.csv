@@ -1,0 +1,4 @@
+date,industry,revenue_stream_1,cogs,operating_costs,accounts_receivable,accounts_payable,inventory_value,short_term_loan,long_term_debt,gst_paid,itc_claimed
+2025-01,manufacturing,500000,360000,90000,110000,130000,320000,90000,260000,25000,9000
+2025-02,manufacturing,480000,350000,88000,120000,135000,330000,95000,255000,24000,8500
+2025-03,manufacturing,490000,352000,87000,118000,140000,335000,98000,250000,24500,8700

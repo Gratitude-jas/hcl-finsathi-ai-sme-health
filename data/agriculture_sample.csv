@@ -1,0 +1,3 @@
+date,industry,revenue_stream_1,cogs,operating_costs,accounts_receivable,accounts_payable,inventory_value,short_term_loan,long_term_debt,gst_paid,tax_deductions,itc_claimed,rent,salaries
+2025-12-01,agriculture,32000,24000,6500,12000,18000,25000,8000,25000,3200,900,600,2500,3500
+2025-12-15,agriculture,34000,25500,6800,13000,19000,26000,8500,25000,3400,950,650,2600,3600

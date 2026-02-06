@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Web site created using create-react-app" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <!--
+      Notice the use of %PUBLIC_URL% in the tags above.
+      It will be replaced with the URL of the `public` folder during the build.
+      Only files inside the `public` folder can be referenced from the HTML.
+
+      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
+      work correctly both with client-side routing and a non-root public URL.
+      Learn how to configure a non-root public URL by running `npm run build`.
+    -->
+    <title>React App</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <!--
+      This HTML file is a template.
+      If you open it directly in the browser, you will see an empty page.
+
+      You can add webfonts, meta tags, or analytics to this file.
+      The build step will place the bundled scripts into the <body> tag.
+
+      To begin the development, run `npm start` or `yarn start`.
+      To create a production bundle, use `npm run build` or `yarn build`.
+    -->
+      <!-- Replace or add after the Health Score section -->
+
+<div id="results-section" style="display:none;" class="results-container">
+    <h2 style="color: var(--color-text); margin-bottom: 16px;">Results</h2>
+    
+    <!-- Health Score + Loan Readiness -->
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; gap: 16px;">
+        <div>
+            <p style="color: var(--color-text-secondary); font-size: 12px; margin: 0;">Health Score</p>
+            <div style="font-size: 32px; font-weight: bold; color: var(--color-text);">
+                <span id="health-score">0</span>/100
+                <span id="health-status" style="font-size: 14px; margin-left: 8px; padding: 4px 12px; border-radius: 4px;"></span>
+            </div>
+        </div>
+        
+        <!-- Loan Readiness Badge -->
+        <div id="loan-readiness-card" style="
+            flex: 1;
+            padding: 16px;
+            border-radius: 8px;
+            border-left: 4px solid;
+            background-color: rgba(0,0,0,0.1);
+        ">
+            <p style="color: var(--color-text-secondary); font-size: 11px; margin: 0 0 6px 0; text-transform: uppercase; letter-spacing: 0.5px;">
+                Loan Readiness
+            </p>
+            <p id="loan-readiness-label" style="font-size: 16px; font-weight: 600; margin: 0 0 4px 0; color: var(--color-text);"></p>
+            <p id="loan-readiness-desc" style="font-size: 12px; color: var(--color-text-secondary); margin: 0; line-height: 1.4;"></p>
+        </div>
+    </div>
+
+    <!-- NEW disclaimer line -->
+  <p style="font-size: 12px; color: #6b7280; margin: -8px 0 16px 0;">
+    Indicative analysis only; not a formal credit rating.
+  </p>
+
+    
+    <!-- Revenue and Ratios -->
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px;">
+        <div style="background: var(--color-secondary); padding: 12px; border-radius: 6px;">
+            <p style="color: var(--color-text-secondary); font-size: 11px; margin: 0;">Revenue</p>
+            <p style="font-size: 18px; font-weight: 600; color: var(--color-text); margin: 4px 0;">₹<span id="revenue">0</span></p>
+        </div>
+        <div style="background: var(--color-secondary); padding: 12px; border-radius: 6px;">
+            <p style="color: var(--color-text-secondary); font-size: 11px; margin: 0;">Gross Margin</p>
+            <p style="font-size: 18px; font-weight: 600; color: var(--color-text); margin: 4px 0;"><span id="gross-margin">0</span>%</p>
+        </div>
+        <div style="background: var(--color-secondary); padding: 12px; border-radius: 6px;">
+            <p style="color: var(--color-text-secondary); font-size: 11px; margin: 0;">Current Ratio</p>
+            <p style="font-size: 18px; font-weight: 600; color: var(--color-text); margin: 4px 0;"><span id="current-ratio">0</span></p>
+        </div>
+        <div style="background: var(--color-secondary); padding: 12px; border-radius: 6px;">
+            <p style="color: var(--color-text-secondary); font-size: 11px; margin: 0;">Debt Ratio</p>
+            <p style="font-size: 18px; font-weight: 600; color: var(--color-text); margin: 4px 0;"><span id="debt-ratio">0</span>%</p>
+        </div>
+    </div>
+
+    <!-- Rest of existing results... -->
+    
+    <!-- Download PDF Button -->
+    <button id="download-pdf-btn" class="btn btn--primary" style="width: 100%; margin-top: 20px;">
+        📥 Download Analysis Report (PDF)
+    </button>
+</div>
+
+  </body>
+</html>
