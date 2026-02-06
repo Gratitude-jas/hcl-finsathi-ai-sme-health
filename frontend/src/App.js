@@ -2,6 +2,11 @@ import React, { useState } from "react";
 import axios from "axios";
 import html2pdf from "html2pdf.js";
 
+const API_BASE =
+  process.env.REACT_APP_API_BASE ||
+  "https://hcl-finsathi-ai-sme-health-production.up.railway.app";
+
+
 function App() {
   const [file, setFile] = useState(null);
   const [industry, setIndustry] = useState("retail");
@@ -61,9 +66,10 @@ function App() {
       formData.append("industry", industry);
       formData.append("lang", lang);
 
-      const res = await axios.post("http://localhost:5000/analyze", formData, {
-        headers: { "Content-Type": "multipart/form-data" },
-      });
+      const res = await axios.post(`${API_BASE}/analyze`, formData, {
+  headers: { "Content-Type": "multipart/form-data" },
+});
+
       setResults(res.data);
     } catch (err) {
       console.error(err);
